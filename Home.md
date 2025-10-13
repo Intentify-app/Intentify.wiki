@@ -17,9 +17,9 @@ Here is how Intentify is better than `Run JavaScript on Active Safari Tab`:
 
 - "Run JavaScript on Active Safari Tab" only works when you run the Shortcut inside Safari.
 
-## Extension Specification
+## Specifications
 
-The simplest Intentify extension is a JavaScript snippet with a main function that returns a string.
+The simplest Intentify extension is a JavaScript snippet with a `main` function that returns a string.
 
 ```js
 function main(input) {
