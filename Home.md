@@ -54,10 +54,10 @@ async function main(input) {
 }
 ```
 
+## Bonus
+
+Since Intentify uses the [App Intents](https://developer.apple.com/documentation/appintents) framework, it can also be used in [Shortcuts](https://support.apple.com/guide/shortcuts-mac/welcome/mac) and work with other actions nicely.
+
 ## Known Issues
 
 Sometimes, after invoking Intentify in Spotlight, the second text field is focused—this is a Spotlight bug.
-
-## Bonus
-
-Since Intentify uses the [App Intents](https://developer.apple.com/documentation/appintents) framework, it can also be used in [Shortcuts](https://support.apple.com/guide/shortcuts-mac/welcome/mac).
