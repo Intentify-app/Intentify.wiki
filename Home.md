@@ -1,0 +1,63 @@
+## How It Works?
+
+In a nutshell, Intentify uses a [WKWebView](https://developer.apple.com/documentation/webkit/wkwebview) to run JavaScript, which is essentially the same engine used by Safari.
+
+The biggest difference is that [CORS](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS) is completely disabled in Intentify, allowing you to [fetch](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch) anything without encountering errors.
+
+## Extension Specification
+
+The simplest Intentify extension is a JavaScript snippet with a main function that returns a string.
+
+```js
+function main(input) {
+  return input.toUpperCase();
+}
+```
+
+The `input` parameter is the text entered by the user in Spotlight, which is an empty string by default.
+
+To handle async requests, just use an [async function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function):
+
+```js
+async function main(url) {
+  const response = await fetch(url);
+  const result = await response.text();
+  return result;
+}
+```
+
+To provide nicely rendered results, return an object like this:
+
+```js
+function main(input) {
+  return {
+    title: '',
+    subtitle: '',
+    image: '', // base64 data or SF Symbol name
+  };
+}
+```
+
+You can also return an array to provide multiple responses.
+
+See the [built-in examples](https://github.com/Intentify-app/Intentify/tree/main/IntentifyMac/Resources/Extensions) to learn more.
+
+## Built-in APIs
+
+**Intentify.askAI(prompt)**
+
+Used to communicate with [Foundation Models](https://developer.apple.com/documentation/FoundationModels):
+
+```js
+async function main(input) {
+  return await Intentify.askAI(input);
+}
+```
+
+## Known Issues
+
+Sometimes, after invoking Intentify in Spotlight, the second text field is focused—this is a Spotlight bug.
+
+## Bonus
+
+Since Intentify uses the [App Intents](https://developer.apple.com/documentation/appintents) framework, it can also be used in [Shortcuts](https://support.apple.com/guide/shortcuts-mac/welcome/mac).
