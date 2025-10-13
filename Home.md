@@ -1,6 +1,6 @@
 ## How It Works?
 
-In a nutshell, Intentify uses a [WKWebView](https://developer.apple.com/documentation/webkit/wkwebview) to run JavaScript, which is essentially the same engine used by Safari.
+Intentify uses a [WKWebView](https://developer.apple.com/documentation/webkit/wkwebview) to run JavaScript, which is essentially the same engine used by Safari.
 
 The biggest difference is that [CORS](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS) is completely disabled in Intentify, allowing you to [fetch](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch) anything without encountering errors.
 
