@@ -74,4 +74,4 @@ Since Intentify uses the [App Intents](https://developer.apple.com/documentation
 ## Known Issues
 
 - Sometimes, after invoking Intentify in Spotlight, the second text field is focused—this is a Spotlight bug.
-- Sometimes, you must enter something to the second text field as the input—this is a Spotlight bug.
+- Sometimes, you must enter something into the second text field as the input—this is a Spotlight bug.
