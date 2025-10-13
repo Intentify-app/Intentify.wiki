@@ -4,7 +4,7 @@ Intentify uses a [WKWebView](https://developer.apple.com/documentation/webkit/wk
 
 The biggest difference is that [CORS](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS) is completely disabled in Intentify, allowing you to [fetch](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch) anything without encountering errors.
 
-## Run JavaScript for Mac Automation?
+## Why Intentify Is Better
 
 Here is how Intentify is better than `Run JavaScript for Mac Automation`:
 
@@ -13,11 +13,9 @@ Here is how Intentify is better than `Run JavaScript for Mac Automation`:
 - Intentify supports asynchronous functions.
 - Intentify runs predefined files, allowing you to use your favorite editor.
 
-## Run JavaScript on Active Safari Tab?
-
 Here is how Intentify is better than `Run JavaScript on Active Safari Tab`:
 
-"Run JavaScript on Active Safari Tab" only works when you run the Shortcut inside Safari.
+- "Run JavaScript on Active Safari Tab" only works when you run the Shortcut inside Safari.
 
 ## Extension Specification
 
