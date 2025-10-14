@@ -89,6 +89,8 @@ You can also use Intentify as a handy JavaScript engine by leveraging the built-
 
 <img width="862" alt="Eval JavaScript" src="https://github.com/user-attachments/assets/b01d43cc-e0b9-4046-a493-a3faedbe1ad6" />
 
+> You might also want to check out this great tutorial: [https://www.youtube.com/watch?v=U8jcT25nX8U](How To Use Spotlight Actions In macOS Tahoe).
+
 ## Known Issues
 
 - Sometimes, after invoking Intentify in Spotlight, the second text field is focused—this is a Spotlight bug.
