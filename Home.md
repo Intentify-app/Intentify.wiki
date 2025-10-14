@@ -60,7 +60,7 @@ type Result =
   | string
   | { title: string; subtitle?: string; image?: string; };
 
-declare function main(input: string): Promise<Result | Result[] | undefined>;
+declare function main(input: string): Promise<Result | Result[] | null>;
 ```
 
 See the [built-in examples](https://github.com/Intentify-app/Intentify/tree/main/IntentifyMac/Resources/Extensions) to learn more.
