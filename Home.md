@@ -85,6 +85,10 @@ For example, you can create a Shortcut like this and assign a keyboard shortcut 
 
 <img width="862" alt="Shortcuts" src="https://github.com/user-attachments/assets/32f3a58b-02e9-49f2-9bdf-2a84a128bb04" />
 
+You can also use Intentify as a handy JavaScript engine by leveraging the built-in `Eval JavaScript` extension:
+
+<img width="862" alt="Running JavaScript" src="https://github.com/user-attachments/assets/1497ce1c-a284-4e33-89e9-abcf0a432b58" />
+
 ## Known Issues
 
 - Sometimes, after invoking Intentify in Spotlight, the second text field is focused—this is a Spotlight bug.
