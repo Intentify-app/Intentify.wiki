@@ -81,7 +81,7 @@ async function main(input) {
 
 Since Intentify uses the [App Intents](https://developer.apple.com/documentation/appintents) framework, it can also be used in [Shortcuts](https://support.apple.com/guide/shortcuts-mac/welcome/mac) and work with other actions nicely.
 
-For example, you can create a Shortcut like this and assign a keyboard shortcut to quickly run the extension:
+For example, you can create a Shortcut like this and assign a keyboard shortcut to quickly run the `Apple Colors` extension:
 
 <img width="862" alt="Shortcuts" src="https://github.com/user-attachments/assets/32f3a58b-02e9-49f2-9bdf-2a84a128bb04" />
 
