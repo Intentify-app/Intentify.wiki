@@ -8,10 +8,11 @@ The biggest difference is that [CORS](https://developer.mozilla.org/en-US/docs/W
 
 Here is how Intentify is better than `Run JavaScript for Mac Automation`:
 
-- Intentify provides a full-featured JavaScript environment.
+- Intentify runs a full-fledged JavaScript context, with Web APIs.
 - Intentify can be used inline directly within Spotlight.
+- Intentify can show nice results with title, subtitle, and image.
 - Intentify supports asynchronous functions.
-- Intentify runs predefined files, allowing you to use your favorite editor.
+- Intentify runs pre-defined files, allowing you to use your favorite editor.
 
 Here is how Intentify is better than `Run JavaScript on Active Safari Tab`:
 
