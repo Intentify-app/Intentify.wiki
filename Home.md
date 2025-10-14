@@ -53,6 +53,16 @@ function main(input) {
 
 You can also return an array to provide multiple responses.
 
+So essentially, the method's signature looks like this:
+
+```ts
+type Result =
+  | string
+  | { title: string; subtitle?: string; image?: string; };
+
+declare function main(input: string): Promise<Result | Result[] | undefined>;
+```
+
 See the [built-in examples](https://github.com/Intentify-app/Intentify/tree/main/IntentifyMac/Resources/Extensions) to learn more.
 
 ## Built-in APIs
