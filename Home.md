@@ -87,7 +87,7 @@ For example, you can create a Shortcut like this and assign a keyboard shortcut 
 
 You can also use Intentify as a handy JavaScript engine by leveraging the built-in `Eval JavaScript` extension:
 
-<img width="862" alt="Running JavaScript" src="https://github.com/user-attachments/assets/1497ce1c-a284-4e33-89e9-abcf0a432b58" />
+<img width="862" alt="Eval JavaScript" src="https://github.com/user-attachments/assets/b01d43cc-e0b9-4046-a493-a3faedbe1ad6" />
 
 ## Known Issues
 
