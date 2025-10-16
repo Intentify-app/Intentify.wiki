@@ -64,6 +64,21 @@ type Result =
 declare function main(input: string): Promise<Result | Result[] | null>;
 ```
 
+You could also optionally provide a description and image using [JSDoc](https://jsdoc.app) comments:
+
+```js
+/**
+ * Convert the input to uppercase.
+ *
+ * @image textformat
+ */
+function main(input) {
+  return input.toUpperCase();
+}
+```
+
+Intentify extracts them and displays them neatly in Spotlight.
+
 See the [built-in examples](https://github.com/Intentify-app/Intentify/tree/main/IntentifyMac/Resources/Extensions) to learn more.
 
 ## Built-in APIs
