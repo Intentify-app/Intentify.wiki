@@ -61,8 +61,10 @@ type Result =
   | string
   | { title: string; subtitle?: string; image?: string; };
 
-declare function main(input: string): Promise<Result | Result[] | null>;
+declare function main(input: string): Promise<Result | Result[] | undefined>;
 ```
+
+If the extension returns undefined, the input is passed to the next action.
 
 You could also optionally provide a description and image using [JSDoc](https://jsdoc.app) comments:
 
