@@ -73,6 +73,7 @@ You could also optionally provide a description and image using [JSDoc](https://
  * Convert the input to uppercase.
  *
  * @image textformat
+ * @showsDialog false
  */
 function main(input) {
   return input.toUpperCase();
