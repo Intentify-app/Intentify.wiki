@@ -85,7 +85,7 @@ See the [built-in examples](https://github.com/Intentify-app/Intentify/tree/main
 
 ## Built-in APIs
 
-**Intentify.askAI(prompt)**
+### Intentify.askAI(prompt)
 
 Used to communicate with [Foundation Models](https://developer.apple.com/documentation/FoundationModels):
 
@@ -94,6 +94,24 @@ async function main(input) {
   return await Intentify.askAI(input);
 }
 ```
+
+### Intentify.renderUI(html, options)
+
+In Spotlight, this displays results with a polished presentation, while in Shortcuts, it can be used to prompt the user for input.
+
+```js
+async function main(input) {
+  return await Intentify.renderUI(
+    `
+    <h1>Hello!</h1>
+    <button onclick="Intentify.returnValue({ title: 'Hi!', image: 'hands.clap' })">Return Value</button>
+    `,
+    { title: 'What\'s up?', width: 480, height: 270 },
+  );
+}
+```
+
+Use `Intentify.returnValue` to continue execution with a specified result.
 
 ## Bonus
 
