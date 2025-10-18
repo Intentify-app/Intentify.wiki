@@ -111,7 +111,7 @@ async function main(input) {
 }
 ```
 
-Use `Intentify.returnValue` to continue execution with a specified result.
+Use `Intentify.returnValue` to continue execution with the specified `Result` described above.
 
 ## Bonus
 
