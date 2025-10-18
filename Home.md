@@ -10,7 +10,7 @@ Here is how Intentify is better than `Run JavaScript for Mac Automation`:
 
 - Intentify runs a full-fledged JavaScript context, with Web APIs.
 - Intentify can be used inline directly within Spotlight.
-- Intentify can show nice results with title, subtitle, and image.
+- Intentify can use html to render results and ask for input.
 - Intentify supports asynchronous functions.
 - Intentify runs pre-defined files, allowing you to use your favorite editor.
 
