@@ -98,7 +98,7 @@ async function main(input) {
 
 ### Intentify.renderUI(html, options)
 
-In Spotlight, this displays results with a polished presentation, while in Shortcuts, it can be used to prompt the user for input.
+Used to present a polished interface or prompt the user for input.
 
 ```js
 async function main(input) {
