@@ -120,7 +120,7 @@ Used to run a [system service](https://support.apple.com/guide/mac-help/mchlp101
 
 ```js
 async function main(input) {
-  Intentify.runService('Make Sticky', 'Hello') // Returns a boolean
+  return await Intentify.runService('Make Sticky', 'Hello') // Returns a boolean
 }
 ```
 
