@@ -88,7 +88,7 @@ See the [built-in examples](https://github.com/Intentify-app/Intentify/tree/main
 
 ### Intentify.askAI(prompt)
 
-Used to communicate with [Foundation Models](https://developer.apple.com/documentation/FoundationModels):
+Used to communicate with [Foundation Models](https://developer.apple.com/documentation/FoundationModels).
 
 ```js
 async function main(input) {
@@ -113,6 +113,18 @@ async function main(input) {
 ```
 
 Use `Intentify.returnValue` to continue execution with the specified `Result` described above.
+
+### Intentify.runService(name, input)
+
+Used to run a [system service](https://support.apple.com/guide/mac-help/mchlp1012/mac) with input.
+
+```js
+async function main(input) {
+  Intentify.runService('Make Sticky', 'Hello') // Returns a boolean
+}
+```
+
+This allows you to run Shortcuts by enabling them in the services menu.
 
 ## Bonus
 
