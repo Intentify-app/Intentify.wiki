@@ -119,9 +119,9 @@ Use `Intentify.returnValue` to continue execution with the specified `Result` de
 Used to list all available extensions.
 
 ```js
-async function main() {
+async function main(input) {
   const extensions = await Intentify.listExtensions();
-  return undefined;
+  return input;
 }
 ```
 
