@@ -114,6 +114,27 @@ async function main(input) {
 
 Use `Intentify.returnValue` to continue execution with the specified `Result` described above.
 
+### Intentify.listExtensions()
+
+Used to list all available extensions.
+
+```js
+async function main() {
+  const extensions = await Intentify.listExtensions();
+  return undefined;
+}
+```
+
+### Intentify.runExtension(name, input)
+
+Used to run another extension with name and input.
+
+```js
+async function main() {
+  return await Intentify.runExtension('Apple Colors', 'Red');
+}
+```
+
 ### Intentify.runService(name, input)
 
 Used to run a [system service](https://support.apple.com/guide/mac-help/mchlp1012/mac) with input.
