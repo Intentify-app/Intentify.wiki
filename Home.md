@@ -73,7 +73,6 @@ You could also optionally provide a description and image using [JSDoc](https://
  * Convert the input to uppercase.
  *
  * @image textformat
- * @showsDialog false
  */
 function main(input) {
   return input.toUpperCase();
@@ -81,6 +80,12 @@ function main(input) {
 ```
 
 Intentify extracts them and displays them neatly in Spotlight.
+
+Other valid tags are:
+
+- `@displayName`: String. Provides a human-readable display name that differs from the file name.
+- `@showsDialog`: Boolean. Whether to display a dialog showing the result.
+- `@avoidCopy`: Boolean. By default, non-empty results are copied to the system pasteboard. Enabling this option prevents that behavior.
 
 See the [built-in examples](https://github.com/Intentify-app/Intentify/tree/main/IntentifyMac/Resources/Extensions) to learn more.
 
