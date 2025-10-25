@@ -83,7 +83,7 @@ Intentify extracts them and displays them neatly in Spotlight.
 
 Other valid tags are:
 
-- `@displayName`: String. Provides a human-readable display name that differs from the file name.
+- `@displayName`: String. Provides a human-readable display name that differs from the file name. Enclose the name in double quotes if it contains spaces.
 - `@showsDialog`: Boolean. Whether to display a dialog showing the result.
 - `@avoidCopy`: Boolean. By default, non-empty results are copied to the system pasteboard. Enabling this option prevents that behavior.
 
