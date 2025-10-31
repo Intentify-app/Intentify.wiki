@@ -126,7 +126,7 @@ Used to list all available extensions.
 ```js
 async function main(input) {
   const extensions = await Intentify.listExtensions();
-  return input;
+  return JSON.stringify(extensions);
 }
 ```
 
